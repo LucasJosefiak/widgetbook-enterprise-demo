@@ -1,0 +1,25 @@
+name: app_widgetbook
+description: "Widgetbook for the Vault app screens and compositions"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shadcn_flutter:
+    path: ../../design_system
+  vault_app:
+    path: ..
+  widgetbook: ^4.0.0-beta.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.11.1
+
+flutter:
+  uses-material-design: true

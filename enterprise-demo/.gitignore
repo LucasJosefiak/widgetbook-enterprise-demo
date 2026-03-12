@@ -1,0 +1,42 @@
+# Dependencies
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Build outputs
+build/
+/coverage/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter platform build artifacts
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/Pods/
+**/xcuserdata/
+**/dgph
+
+# Miscellaneous
+*.log
+*.swp
+.buildlog/
