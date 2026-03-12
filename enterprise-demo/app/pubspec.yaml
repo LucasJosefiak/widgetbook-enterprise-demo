@@ -1,0 +1,13 @@
+name: vault_app
+description: Vault - A fintech demo app built with shadcn_flutter
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.32.3'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shadcn_flutter:
+    path: ../design_system
